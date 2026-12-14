@@ -1,7 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-export default defineConfig({
+export default defineConfig(({ command }) => ({
+  // GitHub Pages 는 https://<계정>.github.io/playlist/ 아래에 올라가므로 빌드할 때만 하위 경로를 쓴다.
+  base: command === 'build' ? '/playlist/' : '/',
   plugins: [react()],
   server: {
     port: 3000,
@@ -11,4 +13,4 @@ export default defineConfig({
     port: 3000,
     strictPort: true,
   },
-})
+}))
