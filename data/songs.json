@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "새벽 러닝",
+    "singer": "블루모션",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "lyrics": "어둠이 걷히기 전에 신발 끈을 묶어\n차가운 공기를 가르며 한 걸음씩 달려\n숨이 차올라도 멈추지 않을 거야\n오늘의 나는 어제보다 앞서 있어",
+    "duration": 215,
+    "thumbnail": "https://picsum.photos/seed/song-1/300/300"
+  },
+  {
+    "id": 2,
+    "name": "심장이 뛰는 속도",
+    "singer": "블루모션",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "lyrics": "쿵쿵 울리는 박자에 몸을 맡겨\n땀방울이 떨어져도 웃음이 나\n마지막 한 세트만 더 해보자\n우리는 아직 한계를 몰라",
+    "duration": 198,
+    "thumbnail": "https://picsum.photos/seed/song-2/300/300"
+  },
+  {
+    "id": 3,
+    "name": "한 바퀴 더",
+    "singer": "오로라시티",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "lyrics": "트랙 위에 내 그림자가 길게 늘어져\n한 바퀴 더 돌면 새로운 내가 보여\n바람이 등을 밀어주는 저녁\n멈추지 말고 끝까지 가보자",
+    "duration": 232,
+    "thumbnail": "https://picsum.photos/seed/song-3/300/300"
+  },
+  {
+    "id": 4,
+    "name": "불꽃 스텝",
+    "singer": "민트소다",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    "lyrics": "발끝에 불꽃이 튀는 것처럼\n리듬에 맞춰 두 발을 굴러\n거울 속의 나에게 윙크를 보내\n오늘 밤은 아무도 못 말려",
+    "duration": 187,
+    "thumbnail": "https://picsum.photos/seed/song-4/300/300"
+  },
+  {
+    "id": 5,
+    "name": "처마 끝 빗소리",
+    "singer": "비온뒤",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+    "lyrics": "처마 끝에 맺힌 빗방울이 똑 떨어지면\n창가에 앉아 따뜻한 차를 마셔\n젖은 거리 위로 번지는 불빛들\n오늘은 천천히 흘러가도 괜찮아",
+    "duration": 243,
+    "thumbnail": "https://picsum.photos/seed/song-5/300/300"
+  },
+  {
+    "id": 6,
+    "name": "우산 두 개",
+    "singer": "비온뒤",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+    "lyrics": "우산 두 개를 들고 서 있던 정류장\n말없이 내 쪽으로 기울어진 네 우산\n빗소리에 묻혀 전하지 못한 말\n그날의 온도가 아직도 남아 있어",
+    "duration": 256,
+    "thumbnail": "https://picsum.photos/seed/song-6/300/300"
+  },
+  {
+    "id": 7,
+    "name": "젖은 창문",
+    "singer": "달빛정원",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+    "lyrics": "젖은 창문에 손끝으로 그린 작은 별\n흐려진 유리 너머 도시가 잠들어\n비가 그치면 우리 다시 만날까\n구름 사이로 달이 얼굴을 내밀어",
+    "duration": 224,
+    "thumbnail": "https://picsum.photos/seed/song-7/300/300"
+  },
+  {
+    "id": 8,
+    "name": "장마의 끝",
+    "singer": "한서율",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+    "lyrics": "길었던 장마가 끝나는 오후\n하늘 끝에 걸린 무지개 하나\n눅눅했던 마음도 햇볕에 말려\n다시 처음처럼 웃어 보자",
+    "duration": 209,
+    "thumbnail": "https://picsum.photos/seed/song-8/300/300"
+  },
+  {
+    "id": 9,
+    "name": "조용한 책상",
+    "singer": "새벽라디오",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
+    "lyrics": "스탠드 불빛 아래 펼쳐진 노트\n시계 초침 소리만 곁에 있어\n한 줄씩 채워가는 오늘의 약속\n고요 속에서 생각이 맑아져",
+    "duration": 268,
+    "thumbnail": "https://picsum.photos/seed/song-9/300/300"
+  },
+  {
+    "id": 10,
+    "name": "깊은 몰입",
+    "singer": "새벽라디오",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
+    "lyrics": "세상의 소음이 점점 멀어지고\n눈앞엔 오직 하나의 목표\n숨을 고르고 다시 시작해\n흐름을 타면 시간은 멈춰",
+    "duration": 281,
+    "thumbnail": "https://picsum.photos/seed/song-10/300/300"
+  },
+  {
+    "id": 11,
+    "name": "도서관의 오후",
+    "singer": "윤하람",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3",
+    "lyrics": "창가 자리에 내려앉은 오후의 햇살\n책장 넘기는 소리가 음악이 되고\n커피 향이 은은하게 퍼지는 시간\n오늘도 한 챕터를 마무리해",
+    "duration": 237,
+    "thumbnail": "https://picsum.photos/seed/song-11/300/300"
+  },
+  {
+    "id": 12,
+    "name": "마감 전 한 시간",
+    "singer": "이도윤",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3",
+    "lyrics": "남은 시간은 겨우 한 시간\n손끝은 바쁘지만 마음은 차분해\n하나씩 지워가는 할 일 목록\n끝내고 나면 하늘이 보일 거야",
+    "duration": 195,
+    "thumbnail": "https://picsum.photos/seed/song-12/300/300"
+  },
+  {
+    "id": 13,
+    "name": "노을 기차",
+    "singer": "노을기차",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3",
+    "lyrics": "노을빛으로 물든 창밖의 들판\n덜컹이는 리듬에 마음이 풀려\n종착역이 어디든 상관없어\n오늘은 그냥 흘러가고 싶어",
+    "duration": 252,
+    "thumbnail": "https://picsum.photos/seed/song-13/300/300"
+  },
+  {
+    "id": 14,
+    "name": "퇴근길 드라이브",
+    "singer": "오로라시티",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3",
+    "lyrics": "창문을 조금 열고 바람을 들여\n도시의 불빛이 하나둘 켜지면\n오늘의 피곤은 뒤로 흘려보내\n핸들을 잡은 손에 힘이 풀려",
+    "duration": 221,
+    "thumbnail": "https://picsum.photos/seed/song-14/300/300"
+  },
+  {
+    "id": 15,
+    "name": "여름밤 산책",
+    "singer": "민트소다",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3",
+    "lyrics": "매미 소리 잦아든 여름밤 골목\n아이스크림 하나 들고 걷는 길\n가로등 불빛 아래 늘어난 그림자\n이 순간이 오래 남았으면 좋겠어",
+    "duration": 204,
+    "thumbnail": "https://picsum.photos/seed/song-15/300/300"
+  },
+  {
+    "id": 16,
+    "name": "첫눈이 오면",
+    "singer": "한서율",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3",
+    "lyrics": "첫눈이 오면 가장 먼저 네게 말할게\n하얗게 덮인 거리를 같이 걸어가자\n입김이 번지는 겨울 저녁\n따뜻한 손을 꼭 잡고 있을게",
+    "duration": 263,
+    "thumbnail": "https://picsum.photos/seed/song-16/300/300"
+  },
+  {
+    "id": 17,
+    "name": "별빛 자장가",
+    "singer": "달빛정원",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "lyrics": "별빛이 이불처럼 내려앉는 밤\n눈을 감으면 꿈이 문을 두드려\n하루의 걱정은 구름에 맡기고\n포근한 숨결로 잠들어 보자",
+    "duration": 290,
+    "thumbnail": "https://picsum.photos/seed/song-17/300/300"
+  },
+  {
+    "id": 18,
+    "name": "주말 아침 토스트",
+    "singer": "윤하람",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "lyrics": "늦잠 뒤에 퍼지는 고소한 빵 냄새\n커튼 사이로 들어온 느린 햇살\n아무 약속도 없는 토요일 아침\n천천히 시작해도 충분한 하루",
+    "duration": 176,
+    "thumbnail": "https://picsum.photos/seed/song-18/300/300"
+  },
+  {
+    "id": 19,
+    "name": "파도를 타고",
+    "singer": "블루모션",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "lyrics": "푸른 파도 위로 보드를 올려\n짠 내음이 가득한 바다의 바람\n균형을 잡고 몸을 낮추면\n세상이 내 발아래 펼쳐져",
+    "duration": 212,
+    "thumbnail": "https://picsum.photos/seed/song-19/300/300"
+  },
+  {
+    "id": 20,
+    "name": "다시 일어서는 날",
+    "singer": "이도윤",
+    "song": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    "lyrics": "넘어진 자리에서 먼지를 털고\n주먹을 쥐고 다시 앞을 바라봐\n실패는 길 위의 작은 쉼표일 뿐\n나는 다시 일어서 걸어가",
+    "duration": 229,
+    "thumbnail": "https://picsum.photos/seed/song-20/300/300"
+  }
+]
